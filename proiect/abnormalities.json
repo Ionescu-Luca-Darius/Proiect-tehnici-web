@@ -1,0 +1,11 @@
+{
+  "damageTypes": ["pale", "black", "white", "red"],
+  "riskLevels": {
+    "zayin": { "mult": 1.0 },
+    "teth":  { "mult": 1.05 },
+    "he":    { "mult": 1.12 },
+    "waw":   { "mult": 1.25 },
+    "aleph": { "mult": 1.5 }
+  },
+  "notes": "Risk multipliers used by the calculator. Add extra data here if you later want per-abnormality resistances."
+}
